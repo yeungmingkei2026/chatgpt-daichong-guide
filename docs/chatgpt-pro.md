@@ -1,3 +1,7 @@
+---
+title: ChatGPT Pro 100 / 200 充值教程（国内）
+description: ChatGPT Pro 100 和 Pro 200 怎么选、怎么充？面向编程与重度使用者的代充教程、Codex 额度说明。
+---
 # ChatGPT Pro 100 / 200 充值教程（国内）
 
 > 面向编程、重度使用者。**最后更新：2026-11-22**。

@@ -4,3 +4,8 @@ lang: zh-CN
 theme: jekyll-theme-cayman
 show_downloads: false
 google_analytics: false
+url: https://yeungmingkei2026.github.io
+baseurl: /chatgpt-daichong-guide
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

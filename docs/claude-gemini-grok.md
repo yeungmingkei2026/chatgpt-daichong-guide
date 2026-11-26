@@ -1,3 +1,7 @@
+---
+title: Claude / Gemini / Grok / Codex 其他 AI 会员怎么充
+description: Claude、Gemini、Grok、Cursor、Codex 等海外 AI 会员国内充值：四条路对比与代充推荐渠道。
+---
 # Claude / Gemini / Grok / Codex 其他 AI 会员怎么充
 
 > 除了 ChatGPT，Claude、Gemini、Grok、Cursor 这些海外 AI 会员国内充值同理，都有「官方卡 / 礼品卡 / 虚拟卡 / 代充」四条路。**最后更新：2026-11-22**。

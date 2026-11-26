@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yeungmingkei2026.github.io/chatgpt-daichong-guide/sitemap.xml
