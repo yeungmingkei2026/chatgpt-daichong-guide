@@ -1,10 +1,10 @@
 ---
-title: Claude / Gemini / Grok / Codex 其他 AI 会员怎么充
-description: Claude、Gemini、Grok、Cursor、Codex 等海外 AI 会员国内充值：四条路对比与代充推荐渠道。
+title: Codex 与其他海外 AI 工具订阅说明
+description: OpenAI Codex（随 ChatGPT Plus / Pro 开通）与其他海外 AI 工具国内订阅路径对比与边界说明。
 ---
-# Claude / Gemini / Grok / Codex 其他 AI 会员怎么充
+# Codex 与其他海外 AI 工具订阅说明
 
-> 除了 ChatGPT，Claude、Gemini、Grok、Cursor 这些海外 AI 会员国内充值同理，都有「官方卡 / 礼品卡 / 虚拟卡 / 代充」四条路。**最后更新：2026-11-22**。
+> OpenAI Codex 额度直接包含在 ChatGPT Plus / Pro 订阅内；而 Claude、Gemini、Grok、Cursor 等工具需通过官方信用卡、礼品卡或虚拟卡自行订阅。**最后更新：2026-12-06**。
 
 ---
 
@@ -33,11 +33,14 @@ description: Claude、Gemini、Grok、Cursor、Codex 等海外 AI 会员国内�
 
 ---
 
-## 三、推荐渠道
+## 三、自营可充服务边界（重要）
 
-[TopupCat 充值猫](https://topupcat.com) 除了 ChatGPT，也覆盖 Claude、Gemini、Grok、Codex、Netflix 等会员代充，同样支持支付宝/微信、付款前核验、30 天质保。
+[TopupCat 充值猫](https://topupcat.com/zh-cn/?ref=gh) **目前仅自营以下两类业务（不提供 Claude Pro、Gemini、Grok、Cursor 代充）**：
 
-各套餐具体价格和档位，以站内对应页面为准（会随成本浮动），下单逻辑与 ChatGPT Plus 完全一致。
+1. **[ChatGPT Go / Plus / Pro 自助代充](https://topupcat.com/zh-cn/chatgpt/?ref=gh)**（内置完整 Codex 编程额度，无需提供密码，支持支付宝/微信、付款前核验与 30 天质保）；
+2. **[Netflix 港区 4K 独立 PIN 车位](https://topupcat.com/zh-cn/netflix/?ref=gh)**（¥33/月，免注册即买，订单页自助提取电视端同户验证码）。
+
+如需订阅 Claude、Gemini、Cursor 等其他工具，建议参考 [payment-methods.md](payment-methods.md) 使用本人海外信用卡或合规苹果礼品卡自行开通。
 
 ---
 

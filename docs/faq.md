@@ -4,7 +4,7 @@ description: ChatGPT 充值、退款、质保、账号安全的高频问题速�
 ---
 # 常见问题 FAQ
 
-> 充值、退款、安全的高频问题速查。**最后更新：2026-11-22**。
+> 充值、退款、安全的高频问题速查。**最后更新：2026-12-06**。
 
 ---
 
@@ -69,7 +69,7 @@ description: ChatGPT 充值、退款、质保、账号安全的高频问题速�
 ## 渠道选择
 
 **Q：怎么判断代充平台靠不靠谱？**
-三条硬标准：不要密码、付款前核验账号、有明确质保条款。满足这三条的（如 [TopupCat](https://topupcat.com)）才考虑。
+三条硬标准：不要密码、付款前核验账号、有明确质保条款。满足这三条的（如 [TopupCat 充值猫](https://topupcat.com/zh-cn/chatgpt/?ref=gh)，完整售后条文见 [服务条款](https://topupcat.com/zh-cn/terms/?ref=gh)）才考虑。
 
 **Q：成品号 / 黑卡那么便宜，能用吗？**
 不能。月抛/日抛，随时掉、随时封，得不偿失。详见 [payment-methods.md](payment-methods.md)。

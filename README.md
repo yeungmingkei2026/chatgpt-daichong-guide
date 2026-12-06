@@ -1,8 +1,8 @@
-# 国内 ChatGPT / Claude 充值代充教程合集（2026）
+# 国内 ChatGPT Plus / Pro / Codex 与 Netflix 4K 充值教程合集（2026）
 
-> **非官方声明**：本项目是独立的第三方教程整理，与 OpenAI、Anthropic、Google 均无隶属或授权关系。内容只讲「怎么选、怎么充、怎么避坑」，具体以各官方当期条款为准。
+> **非官方声明**：本项目是独立的第三方教程整理，与 OpenAI、Netflix 均无隶属或授权关系。内容只讲「怎么选、怎么充、怎么避坑」，具体以各官方当期条款为准。
 
-没有海外信用卡，想开通 ChatGPT Plus / Pro / Go、Claude、Gemini？这里整理当前所有可行方案的对比、实测流程和封号避坑清单。**最后更新：2026-11-22**。
+没有海外信用卡，想开通 ChatGPT Plus / Pro / Go 或 Netflix 港区 4K？这里整理当前所有可行方案的对比、实测流程和封号避坑清单。**最后更新：2026-12-06**。
 
 ---
 
@@ -24,22 +24,23 @@
 
 ## 二、推荐：自助代充（卡密，无需账号密码）
 
-我长期用的是 [TopupCat 充值猫](https://topupcat.com)，选它是因为三个硬条件：
+我长期用的是 [TopupCat 充值猫](https://topupcat.com/zh-cn/?ref=gh)，选它是因为三个硬条件：
 
 1. **不给密码**：只提交一次 session 会话凭证核验账号，充值后失效，不用交密码；
 2. **付款前先核验**：先确认你的账号能不能充，不能充直接退款，不白花钱；
 3. **30 天质保**：中途掉订阅按剩余天数折算退款；充值失败全额原路退。
 
-当前参考价（人民币，以 [topupcat.com](https://topupcat.com) 下单页为准）：
+当前参考价（人民币，以 [TopupCat 套餐总览页](https://topupcat.com/zh-cn/chatgpt/?ref=gh) 下单页为准）：
 
-| 套餐 | 官方价 | 代充价 | 说明 |
+| 套餐 | 官方价 | 代充价 | 直达入口与说明 |
 |---|---|---|---|
-| ChatGPT Go | $8/月 | ¥69/月 | 轻量日常 |
-| ChatGPT Plus | $20/月 | ¥149/月 | 日常写作 + 较多 Codex |
-| ChatGPT Pro 100 | $100/月 | ¥779/月 | 以编程为主 |
-| ChatGPT Pro 200 | $200/月 | ¥1490/月 | 高强度重度使用 |
+| [ChatGPT Go 代充](https://topupcat.com/zh-cn/chatgpt/go/?ref=gh) | $8/月 | ¥69/月 | 仅限免费账号，轻量日常 |
+| [ChatGPT Plus 代充](https://topupcat.com/zh-cn/chatgpt/plus/?ref=gh) | $20/月 | ¥149/月（临期覆盖 ¥159） | 免费号选 ¥149；剩余 ≤72h Plus 选苹果区覆盖 |
+| [ChatGPT Pro 100 代充](https://topupcat.com/zh-cn/chatgpt/pro/?ref=gh) | $100/月 | ¥759/月 | 原 5x 档，高频 Codex 编程首选 |
+| [ChatGPT Pro 200 代充](https://topupcat.com/zh-cn/chatgpt/pro/?ref=gh) | $200/月 | ¥1490/月 | 原 20x 档，全天候重度使用 |
+| [Netflix 港区 4K 车位](https://topupcat.com/zh-cn/netflix/?ref=gh) | HK$118/整号 | ¥33/月（季付 ¥99） | 独立 Profile + 4 位 PIN，自助提取电视同户验证码 |
 
-> 完整下单步骤见 **[docs/chatgpt-plus.md](docs/chatgpt-plus.md)**。
+> 完整图文步骤见 **[docs/chatgpt-plus.md](docs/chatgpt-plus.md)** 或站内 **[五步自助充值教程](https://topupcat.com/zh-cn/guide/?ref=gh)**。
 
 ---
 
@@ -55,9 +56,10 @@
 
 | 文档 | 内容 |
 |---|---|
-| [docs/chatgpt-plus.md](docs/chatgpt-plus.md) | Plus 充值完整图文步骤 + 续费/覆盖规则 |
-| [docs/chatgpt-pro.md](docs/chatgpt-pro.md) | Pro 100 / 200 怎么选、怎么充 |
-| [docs/claude-gemini-grok.md](docs/claude-gemini-grok.md) | Claude / Gemini / Grok / Codex 其他 AI 怎么充 |
+| [docs/chatgpt-plus.md](docs/chatgpt-plus.md) | Plus 充值完整图文步骤 + 72 小时临期覆盖规则 |
+| [docs/chatgpt-pro.md](docs/chatgpt-pro.md) | Pro 100 / 200 怎么选、怎么充与补差价升级 |
+| [docs/netflix-4k.md](docs/netflix-4k.md) | Netflix 港区 4K 独立 PIN 车位与电视同户验证码教程 |
+| [docs/claude-gemini-grok.md](docs/claude-gemini-grok.md) | Codex 与其他海外 AI 工具官方开通路径说明 |
 | [docs/payment-methods.md](docs/payment-methods.md) | 支付宝 / 微信 / 虚拟卡 / 礼品卡全对比 |
 | [docs/account-safety.md](docs/account-safety.md) | 封号红线 + session 安全 + IP 注意 |
 | [docs/faq.md](docs/faq.md) | 常见问题速查 |

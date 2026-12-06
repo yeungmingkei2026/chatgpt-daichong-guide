@@ -4,7 +4,7 @@ description: 国内没有海外信用卡怎么充 ChatGPT Plus？三步下单流
 ---
 # ChatGPT Plus 充值完整教程（国内，无海外信用卡）
 
-> 目标：把你**自己原有的 ChatGPT 账号**升级成 Plus，保留聊天记录和订阅历史。**最后更新：2026-11-22**。
+> 目标：把你**自己原有的 ChatGPT 账号**升级成 Plus，保留聊天记录和订阅历史。**最后更新：2026-12-06**。
 
 ---
 
@@ -16,7 +16,7 @@ description: 国内没有海外信用卡怎么充 ChatGPT Plus？三步下单流
 | 中等强度的编程（Codex） | ✅ 基本够用 |
 | 大量 Codex 任务、重度编程 | ❌ 建议 Pro，见 [chatgpt-pro.md](chatgpt-pro.md) |
 
-官方价 $20/月，国内代充价约 **¥149/月**（以 [topupcat.com](https://topupcat.com) 为准）。
+官方价 $20/月，国内代充价 **免费账号 ¥149/月、临期 72 小时苹果区覆盖 ¥159/月**（以 [TopupCat ChatGPT Plus 代充页](https://topupcat.com/zh-cn/chatgpt/plus/?ref=gh) 为准）。
 
 ---
 
@@ -40,8 +40,8 @@ description: 国内没有海外信用卡怎么充 ChatGPT Plus？三步下单流
 
 ### 第 2 步：下单并支付
 
-1. 打开 [topupcat.com](https://topupcat.com) 的 ChatGPT Plus 页面。
-2. 选「Plus 月卡」，点购买。
+1. 打开 [TopupCat ChatGPT Plus 专页](https://topupcat.com/zh-cn/chatgpt/plus/?ref=gh)（首次操作可先看 [五步自助充值图文教程](https://topupcat.com/zh-cn/guide/?ref=gh)）。
+2. 免费账号选「Plus 月卡 · 菲律宾区（¥149）」；剩余 ≤72 小时的 Plus 账号选「Plus 月卡 · 苹果 iOS 区（¥159）」。
 3. 用支付宝或微信扫码付款（人民币）。
 
 ### 第 3 步：提交 session，等充值

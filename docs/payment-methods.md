@@ -4,7 +4,7 @@ description: 官方信用卡、美区礼品卡、虚拟卡、第三方代充、�
 ---
 # 国内充值 ChatGPT 的 5 种支付方式全对比
 
-> 先把每种方式的真实门槛和风险讲清，再给结论。**最后更新：2026-11-22**。
+> 先把每种方式的真实门槛和风险讲清，再给结论。**最后更新：2026-12-06**。
 
 ---
 
@@ -63,7 +63,7 @@ description: 官方信用卡、美区礼品卡、虚拟卡、第三方代充、�
 > 2. **付款前先核验**账号能不能充，不能充退款；
 > 3. 有明确**质保条款**（如 30 天掉订阅退款）。
 >
-> [TopupCat 充值猫](https://topupcat.com) 三条都满足，是当前常用渠道之一。
+> [TopupCat 充值猫](https://topupcat.com/zh-cn/chatgpt/plus/?ref=gh) 三条都满足（[Go ¥69](https://topupcat.com/zh-cn/chatgpt/go/?ref=gh) / [Plus ¥149](https://topupcat.com/zh-cn/chatgpt/plus/?ref=gh) / [Pro ¥759 起](https://topupcat.com/zh-cn/chatgpt/pro/?ref=gh)），下单前可看 [五步充值教程](https://topupcat.com/zh-cn/guide/?ref=gh)。
 
 ---
 
