@@ -15,7 +15,7 @@
 | 官方信用卡直付 | $20/月起（约 ¥149） | 需海外 Visa/Master | 低 | 有海外卡的人 |
 | 美区 App Store 礼品卡 | 约 ¥140~170/月 | 需美区 Apple ID | 中 | 有 iPhone 会折腾的人 |
 | 虚拟信用卡 | 约 ¥150 起 | 需实名开卡 | 中 | 长期稳定续费的人 |
-| **第三方代充（卡密）** | **¥149 起** | 支付宝即可 | 看渠道 | **没有海外卡、图省事的人** |
+| **第三方代充（多渠道收银）** | **¥149 起** | USDT / 转数快 FPS / AlipayHK | 看渠道 | **没有海外卡、图省事的人** |
 | 成品号 / 黑卡 | ¥60~88 | 无 | 高（月抛/日抛） | 不推荐 |
 
 > 结论：没海外卡、又想充到**自己原有账号**（保留聊天记录和订阅历史），第三方自助代充是门槛最低、成功率最稳的一条路。下面重点讲这条。
@@ -48,7 +48,7 @@
 
 ## 三、三步快速上手
 
-1. **下单**：在 TopupCat 选套餐，支付宝扫码付款。
+1. **下单**：在 TopupCat 选套餐，通过四链 USDT（0 手续费实时汇率）、香港转数快 FPS 或 AlipayHK 付款（内地支付宝视风控维护状态实时开放）。
 2. **提交会话**：按提示把 `chatgpt.com/api/auth/session` 的 session 粘贴提交（不是密码）。
 3. **等充值**：系统核验账号后自动充值，通常几分钟到账，到账后登录 ChatGPT 确认即可。
 
@@ -63,7 +63,7 @@
 | [docs/netflix-4k.md](docs/netflix-4k.md) | Netflix 港区 4K 独立 PIN 车位与电视同户验证码教程 |
 | [docs/codex-credits.md](docs/codex-credits.md) | OpenAI Codex 编程点数包（250~2500 点）购买与使用说明 |
 | [docs/claude-gemini-grok.md](docs/claude-gemini-grok.md) | Codex、Grok·Cursor 与其他海外 AI 工具官方开通路径说明 |
-| [docs/payment-methods.md](docs/payment-methods.md) | 支付宝 / 虚拟卡 / 礼品卡全对比（注：微信支付因风控暂已停用，本站统一用支付宝） |
+| [docs/payment-methods.md](docs/payment-methods.md) | 4 链 USDT / 香港转数快 FPS / AlipayHK / 虚拟卡 / 礼品卡全对比（微信支付已停用，内地支付宝视风控维护状态开放） |
 | [docs/account-safety.md](docs/account-safety.md) | 封号红线 + session 安全 + IP 注意 |
 | [docs/faq.md](docs/faq.md) | 常见问题速查 |
 
@@ -86,7 +86,7 @@
 
 ---
 
-## 七、English Quick Guide (Alipay Instant Top-Up)
+## 七、English Quick Guide (Multi-Channel Instant Top-Up)
 
 Looking for an automated way to top up your own **ChatGPT Go / Plus / Pro**, **OpenAI Codex Credits**, **Grok · X · Cursor**, or **Netflix HK 4K slot** without an overseas credit card?
 
@@ -94,7 +94,7 @@ Looking for an automated way to top up your own **ChatGPT Go / Plus / Pro**, **O
 - **ChatGPT Plus Top-Up (¥149 / ¥159 72h overwrite)**: [en/chatgpt/plus](https://topupcat.com/en/chatgpt/plus/?ref=gh)
 - **ChatGPT Pro 100 / 200 Recharge**: [en/chatgpt/pro](https://topupcat.com/en/chatgpt/pro/?ref=gh)
 - **OpenAI Codex Credits & Grok · Cursor**: [en/credits](https://topupcat.com/en/credits/?ref=gh) · [en/grok](https://topupcat.com/en/grok/?ref=gh)
-- **Payment & Safety**: Pay via **Alipay QR code**. No account password required — session verification runs before payment, with full refund on failure and a 30-day warranty.
+- **Payment & Safety**: Pay via **4-chain USDT (TRC20 / BEP20 / Polygon / X Layer, 0% fee)**, **Hong Kong FPS**, or **AlipayHK**. No account password required — session verification runs before payment, with full refund on failure and a 30-day warranty.
 
 ---
 

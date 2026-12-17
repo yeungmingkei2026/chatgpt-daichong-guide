@@ -42,7 +42,7 @@ description: 国内没有海外信用卡怎么充 ChatGPT Plus？三步下单流
 
 1. 打开 [TopupCat ChatGPT Plus 专页](https://topupcat.com/zh-cn/chatgpt/plus/?ref=gh)（首次操作可先看 [五步自助充值图文教程](https://topupcat.com/zh-cn/guide/?ref=gh)）。
 2. 免费账号选「Plus 月卡 · 菲律宾区（¥149）」；剩余 ≤72 小时的 Plus 账号选「Plus 月卡 · 苹果 iOS 区（¥159）」。
-3. 用支付宝扫码或手机跳转付款（人民币）。
+3. 在收银台任选四链 USDT（0 手续费）、香港转数快 FPS 或 AlipayHK 完成付款（具体可用通道以收银台实时显示为准）。
 
 ### 第 3 步：提交 session，等充值
 
