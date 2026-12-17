@@ -37,7 +37,7 @@ description: OpenAI Codex 编程点数包、Grok·X·Cursor 三合一自动充�
 
 [TopupCat 充值猫](https://topupcat.com/zh-cn/?ref=gh) **目前自营以下四类核心业务（不提供 Claude Pro、Gemini 代充）**：
 
-1. **[ChatGPT Go / Plus / Pro 自助代充](https://topupcat.com/zh-cn/chatgpt/?ref=gh)**（内置 Codex 编程额度，无需提供密码，支持支付宝/微信、付款前核验与 30 天质保）；
+1. **[ChatGPT Go / Plus / Pro 自助代充](https://topupcat.com/zh-cn/chatgpt/?ref=gh)**（内置 Codex 编程额度，无需提供密码，支持支付宝/付款前核验与 30 天质保）；
 2. **[OpenAI Codex 编程点数包](https://topupcat.com/zh-cn/credits/?ref=gh)**（250 / 500 / 1000 / 2500 点全自动秒充，¥109 起，在用 Go / Plus / Pro 账号直接到账）；
 3. **[Grok · X · Cursor 三合一全自动充值](https://topupcat.com/zh-cn/grok/?ref=gh)**（Plus ¥89 起至 Ultra ¥1,990，使用 `grok.com` `sso` Cookie 免密校验直充，30 天质保）；
 4. **[Netflix 港区 4K 独立 PIN 车位](https://topupcat.com/zh-cn/netflix/?ref=gh)**（¥33/月，免注册即买，订单页自助提取电视端同户验证码）。
