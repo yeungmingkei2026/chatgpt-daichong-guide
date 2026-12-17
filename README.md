@@ -2,7 +2,7 @@
 
 > **非官方声明**：本项目是独立的第三方教程整理，与 OpenAI、Netflix 均无隶属或授权关系。内容只讲「怎么选、怎么充、怎么避坑」，具体以各官方当期条款为准。
 
-没有海外信用卡，想开通 ChatGPT Plus / Pro / Go 或 Netflix 港区 4K？这里整理当前所有可行方案的对比、实测流程和封号避坑清单。**最后更新：2026-12-06**。
+没有海外信用卡，想开通 ChatGPT Plus / Pro / Go、Codex 编程点数、Grok · Cursor 三合一或 Netflix 港区 4K？这里整理当前所有可行方案的对比、实测流程和封号避坑清单。**最后更新：2026-12-18**。
 
 ---
 
@@ -38,6 +38,8 @@
 | [ChatGPT Plus 代充](https://topupcat.com/zh-cn/chatgpt/plus/?ref=gh) | $20/月 | ¥149/月（临期覆盖 ¥159） | 免费号选 ¥149；剩余 ≤72h Plus 选苹果区覆盖 |
 | [ChatGPT Pro 100 代充](https://topupcat.com/zh-cn/chatgpt/pro/?ref=gh) | $100/月 | ¥759/月 | 原 5x 档，高频 Codex 编程首选 |
 | [ChatGPT Pro 200 代充](https://topupcat.com/zh-cn/chatgpt/pro/?ref=gh) | $200/月 | ¥1490/月 | 原 20x 档，全天候重度使用 |
+| [OpenAI Codex 编程点数包](https://topupcat.com/zh-cn/credits/?ref=gh) | 官方按量点数 | ¥109 起（250~2500 点） | 在用 Go/Plus/Pro 即充即到，免密码全自动 |
+| [Grok · X · Cursor 三合一](https://topupcat.com/zh-cn/grok/?ref=gh) | Plus~Ultra | ¥89 起 | `grok.com` `sso` 免密校验，Plus/Premium/Super/Ultra |
 | [Netflix 港区 4K 车位](https://topupcat.com/zh-cn/netflix/?ref=gh) | HK$118/整号 | ¥33/月（季付 ¥99） | 独立 Profile + 4 位 PIN，自助提取电视同户验证码 |
 
 > 完整图文步骤见 **[docs/chatgpt-plus.md](docs/chatgpt-plus.md)** 或站内 **[五步自助充值教程](https://topupcat.com/zh-cn/guide/?ref=gh)**。
@@ -59,7 +61,8 @@
 | [docs/chatgpt-plus.md](docs/chatgpt-plus.md) | Plus 充值完整图文步骤 + 72 小时临期覆盖规则 |
 | [docs/chatgpt-pro.md](docs/chatgpt-pro.md) | Pro 100 / 200 怎么选、怎么充与补差价升级 |
 | [docs/netflix-4k.md](docs/netflix-4k.md) | Netflix 港区 4K 独立 PIN 车位与电视同户验证码教程 |
-| [docs/claude-gemini-grok.md](docs/claude-gemini-grok.md) | Codex 与其他海外 AI 工具官方开通路径说明 |
+| [docs/codex-credits.md](docs/codex-credits.md) | OpenAI Codex 编程点数包（250~2500 点）购买与使用说明 |
+| [docs/claude-gemini-grok.md](docs/claude-gemini-grok.md) | Codex、Grok·Cursor 与其他海外 AI 工具官方开通路径说明 |
 | [docs/payment-methods.md](docs/payment-methods.md) | 支付宝 / 微信 / 虚拟卡 / 礼品卡全对比 |
 | [docs/account-safety.md](docs/account-safety.md) | 封号红线 + session 安全 + IP 注意 |
 | [docs/faq.md](docs/faq.md) | 常见问题速查 |
@@ -80,6 +83,18 @@
 - 已有未到期订阅 → 官方一般不能叠加，需等到期或选择覆盖（见 plus 文档）。
 - 新账号用 Codex 可能要手机验证 → 用接码平台，或升级会员后多数不再提示。
 - 充值后掉订阅 → 30 天质保内按剩余天数退款，别急着自己改账号。
+
+---
+
+## 七、English Quick Guide (Alipay & WeChat Pay Instant Top-Up)
+
+Looking for an automated way to top up your own **ChatGPT Go / Plus / Pro**, **OpenAI Codex Credits**, **Grok · X · Cursor**, or **Netflix HK 4K slot** without an overseas credit card?
+
+- **Storefront (English)**: [TopupCat English Home](https://topupcat.com/en/?ref=gh)
+- **ChatGPT Plus Top-Up (¥149 / ¥159 72h overwrite)**: [en/chatgpt/plus](https://topupcat.com/en/chatgpt/plus/?ref=gh)
+- **ChatGPT Pro 100 / 200 Recharge**: [en/chatgpt/pro](https://topupcat.com/en/chatgpt/pro/?ref=gh)
+- **OpenAI Codex Credits & Grok · Cursor**: [en/credits](https://topupcat.com/en/credits/?ref=gh) · [en/grok](https://topupcat.com/en/grok/?ref=gh)
+- **Payment & Safety**: Pay via **Alipay or WeChat Pay QR code**. No account password required — session verification runs before payment, with full refund on failure and a 30-day warranty.
 
 ---
 
