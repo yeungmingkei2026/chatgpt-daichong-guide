@@ -33,7 +33,7 @@ Pro 的核心差异在 **Codex 额度**：Pro 100 约 Plus 的 5 倍，Pro 200 �
 ## 三、充值流程（与 Plus 基本一致）
 
 1. 登录 chatgpt.com，访问 `https://chatgpt.com/api/auth/session` 复制 session。
-2. 在 [TopupCat Pro 专页](https://topupcat.com/zh-cn/chatgpt/pro/?ref=gh) 选 Pro 100 或 Pro 200，在收银台任选 USDT（0 手续费，大额首选）/ 转数快 FPS / AlipayHK 付款（若刚在同站充过 Plus 想升级，可直接用站内「补差价升级」折算剩余天数）。
+2. 在 [TopupCat Pro 专页](https://topupcat.com/zh-cn/chatgpt/pro/?ref=gh) 选 Pro 100 或 Pro 200，在收银台任选支付宝（0 手续费）/ USDT（0 手续费，大额首选）/ 转数快 FPS / AlipayHK 付款（若刚在同站充过 Plus 想升级，可直接用站内「补差价升级」折算剩余天数）。
 3. 提交 session，系统核验账号后自动充值。
 4. 到账后在「设置 → 订阅」核对 Pro 档位。
 

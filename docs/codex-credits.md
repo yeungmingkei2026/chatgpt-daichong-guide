@@ -4,13 +4,13 @@ description: OpenAI Codex 编程点数包适用条件、四档定价（¥109 起
 ---
 # OpenAI Codex 编程点数包充值指南
 
-> OpenAI Codex 编程点数包用于补充重度代码生成与代理任务消耗，适用于已经在用 ChatGPT Go、Plus 或 Pro 的个人账号。**最后更新：2026-12-18**。
+> OpenAI Codex 编程点数包用于补充重度代码生成与代理任务消耗，适用于已经在用 ChatGPT Go、Plus 或 Pro 的个人账号。**最后更新：2026-12-20**。
 
 ---
 
 ## 一、四档点数与适用人群
 
-在 [TopupCat Codex 编程点数专区](https://topupcat.com/zh-cn/credits/?ref=gh) 可直接选购以下 4 档全自动点数包（一次采购，支持 USDT / 转数快 FPS / AlipayHK，无需账号密码）：
+在 [TopupCat Codex 编程点数专区](https://topupcat.com/zh-cn/credits/?ref=gh) 可直接选购以下 4 档全自动点数包（一次采购，支持支付宝 / USDT / 转数快 FPS / AlipayHK，无需账号密码）：
 
 | 档位 | 参考价 | 适用场景 |
 |---|---|---|
@@ -34,7 +34,7 @@ description: OpenAI Codex 编程点数包适用条件、四档定价（¥109 起
 ## 三、三步全自动充值流程
 
 1. 打开 **[Codex 编程点数专区](https://topupcat.com/zh-cn/credits/?ref=gh)** 选择 250 / 500 / 1000 / 2500 点档位。
-2. 粘贴 session 会话完成资格预检，在收银台选用 USDT（0 手续费）、香港转数快 FPS 或 AlipayHK 支付。
+2. 粘贴 session 会话完成资格预检，在收银台选用支付宝（0 手续费）、USDT（0 手续费）、香港转数快 FPS 或 AlipayHK 支付。
 3. 系统全自动采购兑现，通常几分钟内在订单页更新到账状态。
 
 ---
