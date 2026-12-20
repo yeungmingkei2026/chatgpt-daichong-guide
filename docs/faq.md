@@ -4,7 +4,7 @@ description: ChatGPT 充值、退款、质保、账号安全的高频问题速�
 ---
 # 常见问题 FAQ
 
-> 充值、退款、安全的高频问题速查。**最后更新：2026-12-06**。
+> 充值、退款、安全的高频问题速查。**最后更新：2026-12-20**。
 
 ---
 
@@ -39,8 +39,8 @@ description: ChatGPT 充值、退款、质保、账号安全的高频问题速�
 
 ## 退款与质保
 
-**Q：充值失败能退吗？**
-能，全额原路退回。
+**Q：账号不符合条件会白扣钱吗？充值失败能退吗？**
+**付款前免费离线预检拦截不扣钱**；付款后极少数异常未能充值，**100% 原路全额退款**。
 
 **Q：充值成功后想退能退吗？**
 不能。所以下单前先确认账号状态（见 plus 文档）。
@@ -59,7 +59,7 @@ description: ChatGPT 充值、退款、质保、账号安全的高频问题速�
 只要账号行为正常（单人单号、固定地区、干净 IP），风险可控。封号多数是账号自身行为问题。
 
 **Q：Outlook 邮箱注册的账号能充吗？**
-能，但稳定性比 Gmail 差，建议优先 Gmail。
+能，但稳定性比 Gmail 差，建议优先 Gmail（注意：**苹果 iOS 覆盖渠道（¥159）禁止 `@gmail.com`，Gmail 账号请选菲律宾区或埃及区**）。
 
 **Q：新账号用 Codex 提示手机验证怎么办？**
 升级会员后多数不再提示；仍提示可用接码平台。
@@ -69,7 +69,7 @@ description: ChatGPT 充值、退款、质保、账号安全的高频问题速�
 ## 渠道选择
 
 **Q：怎么判断代充平台靠不靠谱？**
-三条硬标准：不要密码、付款前核验账号、有明确质保条款。满足这三条的（如 [TopupCat 充值猫](https://topupcat.com/zh-cn/chatgpt/?ref=gh)，完整售后条文见 [服务条款](https://topupcat.com/zh-cn/terms/?ref=gh)）才考虑。
+三条硬标准：不要密码、付款前核验账号、有明确质保条款。满足这三条的（如 [TopupCat 充值猫](https://topupcat.com/zh-cn/chatgpt/?utm_source=github&utm_medium=repo&utm_campaign=guide)，完整售后条文见 [服务条款](https://topupcat.com/zh-cn/terms/?utm_source=github&utm_medium=repo&utm_campaign=guide)）才考虑。
 
 **Q：成品号 / 黑卡那么便宜，能用吗？**
 不能。月抛/日抛，随时掉、随时封，得不偿失。详见 [payment-methods.md](payment-methods.md)。

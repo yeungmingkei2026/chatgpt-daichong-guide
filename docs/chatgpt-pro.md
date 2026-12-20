@@ -4,7 +4,7 @@ description: ChatGPT Pro 100 和 Pro 200 怎么选、怎么充？面向编程与
 ---
 # ChatGPT Pro 100 / 200 充值教程（国内）
 
-> 面向编程、重度使用者。**最后更新：2026-12-06**。
+> 面向编程、重度使用者。**最后更新：2026-12-20**。
 
 ---
 
@@ -12,11 +12,11 @@ description: ChatGPT Pro 100 和 Pro 200 怎么选、怎么充？面向编程与
 
 | 档位 | 官方价 | 代充参考价 | 适合谁 |
 |---|---|---|---|
-| [Plus](https://topupcat.com/zh-cn/chatgpt/plus/?ref=gh) | $20/月 | ¥149/月 | 日常 + 中等 Codex |
-| [Pro 100](https://topupcat.com/zh-cn/chatgpt/pro/?ref=gh) | $100/月 | ¥759/月 | 原 5x 档，以编程为主，Codex 用量大 |
-| [Pro 200](https://topupcat.com/zh-cn/chatgpt/pro/?ref=gh) | $200/月 | ¥1490/月 | 原 20x 档，重度全天候使用 |
+| [Plus](https://topupcat.com/zh-cn/chatgpt/plus/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $20/月 | ¥149/月 | 日常 + 中等 Codex |
+| [Pro 100](https://topupcat.com/zh-cn/chatgpt/pro/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $100/月 | ¥759/月 | 原 5x 档，以编程为主，Codex 用量大 |
+| [Pro 200](https://topupcat.com/zh-cn/chatgpt/pro/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $200/月 | ¥1490/月 | 原 20x 档，重度全天候使用 |
 
-> 实时价格与补差价升级试算以 [TopupCat ChatGPT Pro 代充页](https://topupcat.com/zh-cn/chatgpt/pro/?ref=gh) 为准。
+> 实时价格以 [TopupCat ChatGPT Pro 代充页](https://topupcat.com/zh-cn/chatgpt/pro/?utm_source=github&utm_medium=repo&utm_campaign=guide) 为准。
 
 Pro 的核心差异在 **Codex 额度**：Pro 100 约 Plus 的 5 倍，Pro 200 约 Plus 的 20 倍（不同模型、任务长度、上下文会浮动，不是固定条数）。
 
@@ -33,7 +33,7 @@ Pro 的核心差异在 **Codex 额度**：Pro 100 约 Plus 的 5 倍，Pro 200 �
 ## 三、充值流程（与 Plus 基本一致）
 
 1. 登录 chatgpt.com，访问 `https://chatgpt.com/api/auth/session` 复制 session。
-2. 在 [TopupCat Pro 专页](https://topupcat.com/zh-cn/chatgpt/pro/?ref=gh) 选 Pro 100 或 Pro 200，在收银台任选支付宝（0 手续费）/ USDT（0 手续费，大额首选）/ 转数快 FPS / AlipayHK 付款（若刚在同站充过 Plus 想升级，可直接用站内「补差价升级」折算剩余天数）。
+2. 在 [TopupCat Pro 专页](https://topupcat.com/zh-cn/chatgpt/pro/?utm_source=github&utm_medium=repo&utm_campaign=guide) 选 Pro 100 或 Pro 200，在收银台任选支付宝（0 手续费）/ USDT（0 手续费，大额首选）/ 转数快 FPS / AlipayHK 付款。当前支持 **Pro 200 网页端在用自动续费（¥1450）** 与 **Codex 编程点数包按需加购（¥109 起）**（在用 Go / Plus / Pro 账号可直充 250 / 500 / 1000 / 2500 点，见 [codex-credits.md](codex-credits.md)）。
 3. 提交 session，系统核验账号后自动充值。
 4. 到账后在「设置 → 订阅」核对 Pro 档位。
 

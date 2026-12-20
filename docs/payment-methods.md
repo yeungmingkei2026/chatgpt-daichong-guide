@@ -4,7 +4,7 @@ description: 官方信用卡、美区礼品卡、虚拟卡、第三方代充、�
 ---
 # 国内充值 ChatGPT 的 5 种支付方式全对比
 
-> 先把每种方式的真实门槛和风险讲清，再给结论。**最后更新：2026-12-18**。
+> 先把每种方式的真实门槛和风险讲清，再给结论。**最后更新：2026-12-20**。
 
 ---
 
@@ -60,10 +60,10 @@ description: 官方信用卡、美区礼品卡、虚拟卡、第三方代充、�
 
 > 选代充平台的三个硬标准：
 > 1. **不要密码**，只要 session；
-> 2. **付款前先核验**账号能不能充，不能充退款；
+> 2. **付款前免费离线预检拦截不扣钱**，付款后极少数异常未能充值 **100% 原路全额退款**；
 > 3. 有明确**质保条款**（如 30 天掉订阅退款）。
 >
-> [TopupCat 充值猫](https://topupcat.com/zh-cn/chatgpt/plus/?ref=gh) 三条都满足（[Go ¥69](https://topupcat.com/zh-cn/chatgpt/go/?ref=gh) / [Plus ¥149](https://topupcat.com/zh-cn/chatgpt/plus/?ref=gh) / [Pro ¥759 起](https://topupcat.com/zh-cn/chatgpt/pro/?ref=gh)），下单前可看 [五步充值教程](https://topupcat.com/zh-cn/guide/?ref=gh)。
+> [TopupCat 充值猫](https://topupcat.com/zh-cn/chatgpt/plus/?utm_source=github&utm_medium=repo&utm_campaign=guide) 三条都满足（[Go ¥69](https://topupcat.com/zh-cn/chatgpt/go/?utm_source=github&utm_medium=repo&utm_campaign=guide) / [Plus ¥149](https://topupcat.com/zh-cn/chatgpt/plus/?utm_source=github&utm_medium=repo&utm_campaign=guide) / [Pro ¥759 起](https://topupcat.com/zh-cn/chatgpt/pro/?utm_source=github&utm_medium=repo&utm_campaign=guide)），下单前可看 [五步充值教程](https://topupcat.com/zh-cn/guide/?utm_source=github&utm_medium=repo&utm_campaign=guide)。
 
 ---
 

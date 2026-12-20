@@ -24,25 +24,25 @@
 
 ## 二、推荐：自助代充（卡密，无需账号密码）
 
-我长期用的是 [TopupCat 充值猫](https://topupcat.com/zh-cn/?ref=gh)，选它是因为三个硬条件：
+我长期用的是 [TopupCat 充值猫](https://topupcat.com/zh-cn/?utm_source=github&utm_medium=repo&utm_campaign=guide)，选它是因为三个硬条件：
 
 1. **不给密码**：只提交一次 session 会话凭证核验账号，充值后失效，不用交密码；
-2. **付款前先核验**：先确认你的账号能不能充，不能充直接退款，不白花钱；
+2. **付款前免费离线预检**：先确认你的账号能不能充，**付款前免费离线预检拦截不扣钱**，付款后极少数异常未能充值 **100% 原路全额退款**；
 3. **30 天质保**：中途掉订阅按剩余天数折算退款；充值失败全额原路退。
 
-当前参考价（人民币，以 [TopupCat 套餐总览页](https://topupcat.com/zh-cn/chatgpt/?ref=gh) 下单页为准）：
+当前参考价（人民币，以 [TopupCat 套餐总览页](https://topupcat.com/zh-cn/chatgpt/?utm_source=github&utm_medium=repo&utm_campaign=guide) 下单页为准）：
 
 | 套餐 | 官方价 | 代充价 | 直达入口与说明 |
 |---|---|---|---|
-| [ChatGPT Go 代充](https://topupcat.com/zh-cn/chatgpt/go/?ref=gh) | $8/月 | ¥69/月 | 仅限免费账号，轻量日常 |
-| [ChatGPT Plus 代充](https://topupcat.com/zh-cn/chatgpt/plus/?ref=gh) | $20/月 | ¥149/月（临期覆盖 ¥159） | 免费号选 ¥149；剩余 ≤72h Plus 选苹果区覆盖 |
-| [ChatGPT Pro 100 代充](https://topupcat.com/zh-cn/chatgpt/pro/?ref=gh) | $100/月 | ¥759/月 | 原 5x 档，高频 Codex 编程首选 |
-| [ChatGPT Pro 200 代充](https://topupcat.com/zh-cn/chatgpt/pro/?ref=gh) | $200/月 | ¥1490/月 | 原 20x 档，全天候重度使用 |
-| [OpenAI Codex 编程点数包](https://topupcat.com/zh-cn/credits/?ref=gh) | 官方按量点数 | ¥109 起（250~2500 点） | 在用 Go/Plus/Pro 即充即到，免密码全自动 |
-| [Grok · X · Cursor 三合一](https://topupcat.com/zh-cn/grok/?ref=gh) | Plus~Ultra | ¥89 起 | `grok.com` `sso` 免密校验，Plus/Premium/Super/Ultra |
-| [Netflix 港区 4K 车位](https://topupcat.com/zh-cn/netflix/?ref=gh) | HK$118/整号 | ¥33/月（季付 ¥99） | 独立 Profile + 4 位 PIN，自助提取电视同户验证码 |
+| [ChatGPT Go 代充](https://topupcat.com/zh-cn/chatgpt/go/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $8/月 | ¥69/月 | 仅限免费账号，轻量日常 |
+| [ChatGPT Plus 代充](https://topupcat.com/zh-cn/chatgpt/plus/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $20/月 | ¥149/月（临期覆盖 ¥159） | 免费号选 ¥149；剩余 ≤72h Plus 选苹果区覆盖 |
+| [ChatGPT Pro 100 代充](https://topupcat.com/zh-cn/chatgpt/pro/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $100/月 | ¥759/月 | 原 5x 档，高频 Codex 编程首选 |
+| [ChatGPT Pro 200 代充](https://topupcat.com/zh-cn/chatgpt/pro/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $200/月 | ¥1490/月 | 原 20x 档，全天候重度使用 |
+| [OpenAI Codex 编程点数包](https://topupcat.com/zh-cn/credits/?utm_source=github&utm_medium=repo&utm_campaign=guide) | 官方按量点数 | ¥109 起（250~2500 点） | 在用 Go/Plus/Pro 即充即到，免密码全自动 |
+| [Grok · X · Cursor 三合一](https://topupcat.com/zh-cn/grok/?utm_source=github&utm_medium=repo&utm_campaign=guide) | Plus~Ultra | ¥89 起 | `grok.com` `sso` 免密校验，Plus/Premium/Super/Ultra |
+| [Netflix 港区 4K 车位](https://topupcat.com/zh-cn/netflix/?utm_source=github&utm_medium=repo&utm_campaign=guide) | HK$118/整号 | ¥33/月（季付 ¥99） | 独立 Profile + 4 位 PIN，自助提取电视同户验证码 |
 
-> 完整图文步骤见 **[docs/chatgpt-plus.md](docs/chatgpt-plus.md)** 或站内 **[五步自助充值教程](https://topupcat.com/zh-cn/guide/?ref=gh)**。
+> 完整图文步骤见 **[docs/chatgpt-plus.md](docs/chatgpt-plus.md)** 或站内 **[五步自助充值教程](https://topupcat.com/zh-cn/guide/?utm_source=github&utm_medium=repo&utm_campaign=guide)**。
 
 ---
 
@@ -59,7 +59,7 @@
 | 文档 | 内容 |
 |---|---|
 | [docs/chatgpt-plus.md](docs/chatgpt-plus.md) | Plus 充值完整图文步骤 + 72 小时临期覆盖规则 |
-| [docs/chatgpt-pro.md](docs/chatgpt-pro.md) | Pro 100 / 200 怎么选、怎么充与补差价升级 |
+| [docs/chatgpt-pro.md](docs/chatgpt-pro.md) | Pro 100 / 200 怎么选、在用自动续费与 Codex 点数包加购 |
 | [docs/netflix-4k.md](docs/netflix-4k.md) | Netflix 港区 4K 独立 PIN 车位与电视同户验证码教程 |
 | [docs/codex-credits.md](docs/codex-credits.md) | OpenAI Codex 编程点数包（250~2500 点）购买与使用说明 |
 | [docs/claude-gemini-grok.md](docs/claude-gemini-grok.md) | Codex、Grok·Cursor 与其他海外 AI 工具官方开通路径说明 |
@@ -90,10 +90,10 @@
 
 Looking for an automated way to top up your own **ChatGPT Go / Plus / Pro**, **OpenAI Codex Credits**, **Grok · X · Cursor**, or **Netflix HK 4K slot** without an overseas credit card?
 
-- **Storefront (English)**: [TopupCat English Home](https://topupcat.com/en/?ref=gh)
-- **ChatGPT Plus Top-Up (¥149 / ¥159 72h overwrite)**: [en/chatgpt/plus](https://topupcat.com/en/chatgpt/plus/?ref=gh)
-- **ChatGPT Pro 100 / 200 Recharge**: [en/chatgpt/pro](https://topupcat.com/en/chatgpt/pro/?ref=gh)
-- **OpenAI Codex Credits & Grok · Cursor**: [en/credits](https://topupcat.com/en/credits/?ref=gh) · [en/grok](https://topupcat.com/en/grok/?ref=gh)
+- **Storefront (English)**: [TopupCat English Home](https://topupcat.com/en/?utm_source=github&utm_medium=repo&utm_campaign=guide)
+- **ChatGPT Plus Top-Up (¥149 / ¥159 72h overwrite)**: [en/chatgpt/plus](https://topupcat.com/en/chatgpt/plus/?utm_source=github&utm_medium=repo&utm_campaign=guide)
+- **ChatGPT Pro 100 / 200 Recharge**: [en/chatgpt/pro](https://topupcat.com/en/chatgpt/pro/?utm_source=github&utm_medium=repo&utm_campaign=guide)
+- **OpenAI Codex Credits & Grok · Cursor**: [en/credits](https://topupcat.com/en/credits/?utm_source=github&utm_medium=repo&utm_campaign=guide) · [en/grok](https://topupcat.com/en/grok/?utm_source=github&utm_medium=repo&utm_campaign=guide)
 - **Payment & Safety**: Pay via **Mainland Alipay (0% fee)**, **4-chain USDT (TRC20 / BEP20 / Polygon / X Layer, 0% fee)**, **Hong Kong FPS**, or **AlipayHK**. No account password required — session verification runs before payment, with full refund on failure and a 30-day warranty.
 
 ---

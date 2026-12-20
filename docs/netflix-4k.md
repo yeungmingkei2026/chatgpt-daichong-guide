@@ -4,13 +4,13 @@ description: 国内/香港怎么低成本看 Netflix 港区 4K HDR？官方 HK$1
 ---
 # Netflix 港区 4K 车位合租教程（独立 PIN + 自助收码）
 
-> 香港 Netflix 官方高级方案（Premium 4K + HDR）整号月费为 **HK$118/月**（支持 4 个子档案）。单人自用选择正规港区正价直开的独立车位仅需 **¥33/月**。**最后更新：2026-12-06**。
+> 香港 Netflix 官方高级方案（Premium 4K + HDR）整号月费为 **HK$118/月**（支持 4 个子档案）。单人自用选择正规港区正价直开的独立车位仅需 **¥33/月**。**最后更新：2026-12-20**。
 
 ---
 
 ## 一、官方整号 vs 港区 4K 独立车位对比
 
-| 维度 | 香港官方整号直订 | [TopupCat 港区 4K 独立车位](https://topupcat.com/zh-cn/netflix/?ref=gh) | 低价黑卡 / 共享乱号 |
+| 维度 | 香港官方整号直订 | [TopupCat 港区 4K 独立车位](https://topupcat.com/zh-cn/netflix/?utm_source=github&utm_medium=repo&utm_campaign=guide) | 低价黑卡 / 共享乱号 |
 |---|---|---|---|
 | 月均成本 | HK$118/月（整号） | **¥33/月**（季付 ¥99 / 年付 ¥360） | ¥10~18/月 |
 | 画质与片源 | 港区 4K Ultra HD + HDR，自带繁中/粤语字幕 | **同享港区 4K + HDR，自带繁中/粤语字幕** | 多为土耳其/尼日利亚区，常缺中字 |
@@ -22,7 +22,7 @@ description: 国内/香港怎么低成本看 Netflix 港区 4K HDR？官方 HK$1
 
 ## 二、免注册三步开通流程
 
-1. 打开 [TopupCat Netflix 港区 4K 车位专页](https://topupcat.com/zh-cn/netflix/?ref=gh)，选择月付（¥33）、季付（¥99）或年付（¥360）。
+1. 打开 [TopupCat Netflix 港区 4K 车位专页](https://topupcat.com/zh-cn/netflix/?utm_source=github&utm_medium=repo&utm_campaign=guide)，选择月付（¥33）、季付（¥99）或年付（¥360）。
 2. **无需注册账号密码**，填写接收通知的联系邮箱，在收银台选用支付宝（0 手续费）、USDT（0 手续费）、香港转数快 FPS 或 AlipayHK 付款。
 3. 付款后页面即时自动显示分配好的 Netflix 登录邮箱、密码、专属子档案编号（1~4 号）及 **4 位专属 PIN 码**（同时备份到你的邮箱）。
 
