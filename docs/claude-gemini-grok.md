@@ -14,7 +14,7 @@ description: TopupCat 六大自营海外 AI 会员全自动直充说明：Claude
 
 1. **[ChatGPT Go / Plus / Pro 自助代充](https://topupcat.com/zh-cn/chatgpt/?utm_source=github&utm_medium=repo&utm_campaign=guide)**（免密码 `session` 离线验签；Plus `≤72h` 苹果覆盖**仅限原苹果 App Store 渠道 `chatgpt_mobile_ios` 且非 Gmail**）；
 2. **[Claude Pro / Max 美区卡付直充](https://topupcat.com/zh-cn/claude/?utm_source=github&utm_medium=repo&utm_campaign=guide)**（Pro ¥199 / Max 5X ¥1,029 / Max 20X ¥2,079，凭 `claude.ai` `sessionKey` 全自动直充）；
-3. **[Gemini Plus / Pro / Ultra 美区正价直充](https://topupcat.com/zh-cn/gemini/?utm_source=github&utm_medium=repo&utm_campaign=guide)**（Plus ¥99 / Pro ¥199 / Ultra 5X ¥979 / Ultra 20X ¥1,979，限个人 `@gmail.com`）；
+3. **[Gemini 美区正价 & iOS 土区质保直充](https://topupcat.com/zh-cn/gemini/?utm_source=github&utm_medium=repo&utm_campaign=guide)**（**iOS 土区质保：Pro ¥189 / Ultra 5X ¥889 / Ultra 20X ¥1,839**；**美区正价：Plus ¥99 / Pro ¥199 / Ultra 5X ¥979 / Ultra 20X ¥1,979**；均限个人 `@gmail.com`）；
 4. **[OpenAI Codex 编程点数包](https://topupcat.com/zh-cn/credits/?utm_source=github&utm_medium=repo&utm_campaign=guide)**（250 / 500 / 1000 / 2500 点全自动秒充，¥109 起，在用 Go / Plus / Pro 个人号即充即到）；
 5. **[Grok · X · Cursor 三合一全自动充值](https://topupcat.com/zh-cn/grok/?utm_source=github&utm_medium=repo&utm_campaign=guide)**（Plus ¥89 / Premium 半价 ¥149 / **Premium 33% 优惠 ¥199** / Premium 常规 ¥299 / Super ¥999 / Ultra ¥1,990，使用 `grok.com` `sso` Cookie 校验，30 天质保）；
 6. **[Netflix 港区 4K 独立 PIN 车位](https://topupcat.com/zh-cn/netflix/?utm_source=github&utm_medium=repo&utm_campaign=guide)**（¥33/月，免注册即买，订单页自助提取电视端同户验证码）。
@@ -32,12 +32,16 @@ description: TopupCat 六大自营海外 AI 会员全自动直充说明：Claude
 
 ---
 
-## 三、Gemini 美区正价直充：前提条件与本地插件规则
+## 三、Gemini 双渠道直充（iOS 土区质保 vs 美区正价）与插件规则
 
-- **仅限个人 `@gmail.com` 免费号**：系统在付款前自动拦截企业/学校（Google Workspace）域名，且账号当前须无任何在用订阅或试用。
-- **下单前必先关闭 Google 付款资料**：前往 `https://payments.google.com` → 设置 → 关闭付款资料，并重新打开页面等待加载确认（无付款资料则可跳过）。*提醒：关闭付款资料可能影响你同一 Google 账号下其他付费订阅或礼品卡余额，请自行核对后再操作。*
-- **本地只读导出插件**：下载页面提供的 `topupcat-google-helper.zip`，在本地 Chrome/Edge 加载后一键导出 Cookie JSON 提交核验，插件不连接任何第三方服务器。
-- **质保与责任边界**：30 天内非封号原因异常掉订阅可售后；**Google 账号被封禁不保不退**；Google 账号地区归属、Antigravity（反重力）地区不支持或特定模型可用性不在质保范围内。
+- **均仅限个人 `@gmail.com` 免费号**：系统在付款前自动拦截企业/学校（Google Workspace）域名，且账号当前须无任何在用订阅或试用。
+- **iOS 土区 30 天质保频道（Pro ¥189 / Ultra 5X ¥889 / Ultra 20X ¥1,839，推荐）**：
+  - 享 30 天非封号异常掉订按剩余天数折算退款质保；**免手动关闭 Google 付款资料，也无需导出浏览器全量 Cookie**。
+  - 安装页面提供的 **`topupcat-google-helper.zip` v1.1.0（约 12 KB，零 Chrome `debugger` 调试权限）**，在插件内选择「土区质保 (OAuth)」打开 Google 官方登录页授权一次即可，全程经 TopupCat 服务端安全中继换取一次性凭证，**绝不暴露底层代理与密码**。
+- **美区正价频道（Plus ¥99 / Pro ¥199 / Ultra 5X ¥979 / Ultra 20X ¥1,979）**：
+  - **下单前必先关闭 Google 付款资料**：前往 `https://payments.google.com` → 设置 → 关闭付款资料，并重新打开页面等待加载确认（无付款资料可跳过）。*提醒：关闭可能影响同一 Google 账号下其他付费订阅或礼品卡余额，请自行核对后再操作。*
+  - 在 `topupcat-google-helper.zip` 选择「美区正价 (Cookie)」一键复制本地只读 Cookie JSON 提交。
+- **质保与责任边界**：**Google 账号被封禁一律不保不退**；Google 账号地区归属、Antigravity（反重力）地区不支持或特定模型可用性不在质保范围内。
 
 ---
 
