@@ -4,7 +4,7 @@ description: ChatGPT 充值、退款、质保、账号安全的高频问题速�
 ---
 # 常见问题 FAQ
 
-> 充值、退款、安全的高频问题速查。**最后更新：2026-12-20**。
+> 充值、退款、安全的高频问题速查。**最后更新：2026-12-23**。
 
 ---
 
@@ -67,6 +67,12 @@ description: ChatGPT 充值、退款、质保、账号安全的高频问题速�
 ---
 
 ## 渠道选择
+
+**Q：已经有 ChatGPT Plus 会员还能续充覆盖吗？**
+仅当实时核验确认当前为**苹果 App Store 渠道（`chatgpt_mobile_ios`）**个人 Plus、剩余大于 0 且不超过 72 小时（且非 `@gmail.com`）时，才可单独同意走苹果 iOS 覆盖续费（原剩余时间可能作废）。**网页端或 Google Play 在用会员均不能覆盖**，须等到期恢复免费。
+
+**Q：Claude 和 Gemini 代充为什么有特殊风险提示？**
+Claude 美区直充要求账号**必须已过官方 KYC**、严禁反代与共享，且**官方封号或充完秒封不保不退**（非封号掉订按 75% 折算退）；Gemini 美区正价**仅限个人 `@gmail.com`**、须先关闭 `payments.google.com` 付款资料，且不包含账号封禁或 Antigravity/特定模型地区限制售后。详情见 [claude-gemini-grok.md](claude-gemini-grok.md)。
 
 **Q：怎么判断代充平台靠不靠谱？**
 三条硬标准：不要密码、付款前核验账号、有明确质保条款。满足这三条的（如 [TopupCat 充值猫](https://topupcat.com/zh-cn/chatgpt/?utm_source=github&utm_medium=repo&utm_campaign=guide)，完整售后条文见 [服务条款](https://topupcat.com/zh-cn/terms/?utm_source=github&utm_medium=repo&utm_campaign=guide)）才考虑。

@@ -1,8 +1,8 @@
-# 国内 ChatGPT Plus / Pro / Codex 与 Netflix 4K 充值教程合集（2026）
+# 国内 AI 订阅（ChatGPT / Claude / Gemini / Codex / Grok）与 Netflix 4K 充值教程合集（2026）
 
-> **非官方声明**：本项目是独立的第三方教程整理，与 OpenAI、Netflix 均无隶属或授权关系。内容只讲「怎么选、怎么充、怎么避坑」，具体以各官方当期条款为准。
+> **非官方声明**：本项目是独立的第三方教程整理，与 OpenAI、Anthropic、Google、xAI、Netflix 均无隶属或授权关系。内容只讲「怎么选、怎么充、怎么避坑、风险边界在哪里」，具体以各官方当期条款为准。
 
-没有海外信用卡，想开通 ChatGPT Plus / Pro / Go、Codex 编程点数、Grok · Cursor 三合一或 Netflix 港区 4K？这里整理当前所有可行方案的对比、实测流程和封号避坑清单。**最后更新：2026-12-20**。
+没有海外信用卡，想开通 ChatGPT Go / Plus / Pro / Team、Claude Pro / Max（美区）、Gemini Plus / Pro / Ultra（美区正价）、Codex 编程点数、Grok · X · Cursor 三合一或 Netflix 港区 4K？这里整理当前所有可行方案的对比、实测流程和封号避坑清单。**最后更新：2026-12-23**。
 
 ---
 
@@ -35,11 +35,13 @@
 | 套餐 | 官方价 | 代充价 | 直达入口与说明 |
 |---|---|---|---|
 | [ChatGPT Go 代充](https://topupcat.com/zh-cn/chatgpt/go/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $8/月 | ¥69/月 | 仅限免费账号，轻量日常 |
-| [ChatGPT Plus 代充](https://topupcat.com/zh-cn/chatgpt/plus/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $20/月 | ¥149/月（临期覆盖 ¥159） | 免费号选 ¥149；剩余 ≤72h Plus 选苹果区覆盖 |
+| [ChatGPT Plus 代充](https://topupcat.com/zh-cn/chatgpt/plus/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $20/月 | ¥149/月（苹果覆盖 ¥159） | 免费号选 ¥149；**仅原苹果 App Store（≤72h、非 Gmail）** 可选苹果覆盖 |
 | [ChatGPT Pro 100 代充](https://topupcat.com/zh-cn/chatgpt/pro/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $100/月 | ¥759/月 | 原 5x 档，高频 Codex 编程首选 |
-| [ChatGPT Pro 200 代充](https://topupcat.com/zh-cn/chatgpt/pro/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $200/月 | ¥1490/月 | 原 20x 档，全天候重度使用 |
+| [ChatGPT Pro 200 代充](https://topupcat.com/zh-cn/chatgpt/pro/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $200/月 | ¥1490/月 | 原 20x 档，支持网页在用自动续费（¥1450） |
+| [Claude Pro / Max 美区直充](https://topupcat.com/zh-cn/claude/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $20 / $100 / $200 | ¥199 / ¥1,029 / ¥2,079 | `sessionKey` 免密，**限已过官方 KYC**；封号秒封不保，掉订 75% 退 |
+| [Gemini Plus / Pro / Ultra 美区](https://topupcat.com/zh-cn/gemini/?utm_source=github&utm_medium=repo&utm_campaign=guide) | $9.99 ~ $199.99 | ¥99 ~ ¥1,979 | **限个人 `@gmail.com`**，须先关 `payments.google.com` 并用本地插件导号 |
 | [OpenAI Codex 编程点数包](https://topupcat.com/zh-cn/credits/?utm_source=github&utm_medium=repo&utm_campaign=guide) | 官方按量点数 | ¥109 起（250~2500 点） | 在用 Go/Plus/Pro 即充即到，免密码全自动 |
-| [Grok · X · Cursor 三合一](https://topupcat.com/zh-cn/grok/?utm_source=github&utm_medium=repo&utm_campaign=guide) | Plus~Ultra | ¥89 起 | `grok.com` `sso` 免密校验，Plus/Premium/Super/Ultra |
+| [Grok · X · Cursor 三合一](https://topupcat.com/zh-cn/grok/?utm_source=github&utm_medium=repo&utm_campaign=guide) | Plus~Ultra（6 档） | ¥89 起（含 33% 优惠 ¥199） | `grok.com` `sso` 免密校验，Plus / 半价 / 33% 优惠 / 常规 / Super / Ultra |
 | [Netflix 港区 4K 车位](https://topupcat.com/zh-cn/netflix/?utm_source=github&utm_medium=repo&utm_campaign=guide) | HK$118/整号 | ¥33/月（季付 ¥99） | 独立 Profile + 4 位 PIN，自助提取电视同户验证码 |
 
 > 完整图文步骤见 **[docs/chatgpt-plus.md](docs/chatgpt-plus.md)** 或站内 **[五步自助充值教程](https://topupcat.com/zh-cn/guide/?utm_source=github&utm_medium=repo&utm_campaign=guide)**。
@@ -62,7 +64,7 @@
 | [docs/chatgpt-pro.md](docs/chatgpt-pro.md) | Pro 100 / 200 怎么选、在用自动续费与 Codex 点数包加购 |
 | [docs/netflix-4k.md](docs/netflix-4k.md) | Netflix 港区 4K 独立 PIN 车位与电视同户验证码教程 |
 | [docs/codex-credits.md](docs/codex-credits.md) | OpenAI Codex 编程点数包（250~2500 点）购买与使用说明 |
-| [docs/claude-gemini-grok.md](docs/claude-gemini-grok.md) | Codex、Grok·Cursor 与其他海外 AI 工具官方开通路径说明 |
+| [docs/claude-gemini-grok.md](docs/claude-gemini-grok.md) | Claude 美区（KYC + 风险边界）、Gemini 美区正价、Grok 6 档与 Codex 说明 |
 | [docs/payment-methods.md](docs/payment-methods.md) | 支付宝 / 4 链 USDT / 香港转数快 FPS / AlipayHK / 虚拟卡 / 礼品卡全对比（暂不支持微信支付） |
 | [docs/account-safety.md](docs/account-safety.md) | 封号红线 + session 安全 + IP 注意 |
 | [docs/faq.md](docs/faq.md) | 常见问题速查 |
@@ -88,12 +90,12 @@
 
 ## 七、English Quick Guide (Multi-Channel Instant Top-Up)
 
-Looking for an automated way to top up your own **ChatGPT Go / Plus / Pro**, **OpenAI Codex Credits**, **Grok · X · Cursor**, or **Netflix HK 4K slot** without an overseas credit card?
+Looking for an automated way to top up your own **ChatGPT Go / Plus / Pro**, **Claude US (Pro / Max)**, **Gemini US Official (Plus / Pro / Ultra)**, **OpenAI Codex Credits**, **Grok · X · Cursor**, or **Netflix HK 4K slot** without an overseas credit card?
 
 - **Storefront (English)**: [TopupCat English Home](https://topupcat.com/en/?utm_source=github&utm_medium=repo&utm_campaign=guide)
-- **ChatGPT Plus Top-Up (¥149 / ¥159 72h overwrite)**: [en/chatgpt/plus](https://topupcat.com/en/chatgpt/plus/?utm_source=github&utm_medium=repo&utm_campaign=guide)
-- **ChatGPT Pro 100 / 200 Recharge**: [en/chatgpt/pro](https://topupcat.com/en/chatgpt/pro/?utm_source=github&utm_medium=repo&utm_campaign=guide)
-- **OpenAI Codex Credits & Grok · Cursor**: [en/credits](https://topupcat.com/en/credits/?utm_source=github&utm_medium=repo&utm_campaign=guide) · [en/grok](https://topupcat.com/en/grok/?utm_source=github&utm_medium=repo&utm_campaign=guide)
+- **ChatGPT Plus / Pro Top-Up**: [en/chatgpt/plus](https://topupcat.com/en/chatgpt/plus/?utm_source=github&utm_medium=repo&utm_campaign=guide) (`Apple App Store <=72h overwrite only; Web/Google Play excluded`) · [en/chatgpt/pro](https://topupcat.com/en/chatgpt/pro/?utm_source=github&utm_medium=repo&utm_campaign=guide)
+- **Claude US & Gemini US Top-Up**: [en/claude](https://topupcat.com/en/claude/?utm_source=github&utm_medium=repo&utm_campaign=guide) (`KYC required beforehand; bans non-refundable`) · [en/gemini](https://topupcat.com/en/gemini/?utm_source=github&utm_medium=repo&utm_campaign=guide) (`personal @gmail.com only after closing payments.google.com`)
+- **Codex Credits, Grok · Cursor & Netflix HK 4K**: [en/credits](https://topupcat.com/en/credits/?utm_source=github&utm_medium=repo&utm_campaign=guide) · [en/grok](https://topupcat.com/en/grok/?utm_source=github&utm_medium=repo&utm_campaign=guide) · [en/netflix](https://topupcat.com/en/netflix/?utm_source=github&utm_medium=repo&utm_campaign=guide)
 - **Payment & Safety**: Pay via **Mainland Alipay (0% fee)**, **4-chain USDT (TRC20 / BEP20 / Polygon / X Layer, 0% fee)**, **Hong Kong FPS**, or **AlipayHK**. No account password required — session verification runs before payment, with full refund on failure and a 30-day warranty.
 
 ---
